@@ -1,6 +1,18 @@
 {
   "albums": [
     {
+      "id": "GN8-2026",
+      "titre": "Grand National en 8- Dec 2026",
+      "image": "images/image0.jpeg",
+      "lien": "https://photos.app.goo.gl/UFgFRU2wivvYqgzz8"
+    },
+    {
+      "id": "PJ2-Dec2026",
+      "titre": "PJ2 Dec 2026",
+      "image": "images/958842122_18179673892459765_8219366441209754580_n.jpg",
+      "lien": "https://photos.app.goo.gl/ctYmjiRreMtjhC6XA"
+    },
+    {
       "id": "MEULAN2026",
       "titre": "TDR Meulan Nov 2026",
       "image": "images/tdr-meulan2026-mini.jpg",
